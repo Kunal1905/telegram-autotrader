@@ -1,0 +1,30 @@
+{
+  "name": "auto-trader",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "worker": "ts-node --esm --project tsconfig.worker.json worker/telegram-worker.ts",
+    "start:all": "concurrently \"npm run dev\" \"npm run worker\""
+  },
+  "dependencies": {
+    "next": "14.2.5",
+    "react": "^18",
+    "react-dom": "^18",
+    "telegram": "^2.22.2",
+    "kiteconnect": "^4.0.1",
+    "better-sqlite3": "^11.6.0",
+    "concurrently": "^8.2.2",
+    "dotenv": "^16.4.5"
+  },
+  "devDependencies": {
+    "typescript": "^5",
+    "@types/node": "^20",
+    "@types/react": "^18",
+    "@types/react-dom": "^18",
+    "@types/better-sqlite3": "^7",
+    "ts-node": "^10.9.2"
+  }
+}
